@@ -5,9 +5,7 @@
 <data.sql>
 
 
-![](https://user-images.githubusercontent.com/55652913/85849810-9e096b80-b7e6-11ea-977f-3fe41c08db2d.JPG)
-
-데이터베이스에는 위와같이 들어가 있다.
+![](https://user-images.githubusercontent.com/55652913/85849810-9e096b80-b7e6-11ea-977f-3fe41c08db2d.JPG) 데이터베이스에는 위와같이 들어가 있다.
 
 ![](https://user-images.githubusercontent.com/55652913/85849912-c729fc00-b7e6-11ea-96c2-f86181b8bc81.JPG)
 
